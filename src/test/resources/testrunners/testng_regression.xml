@@ -1,0 +1,20 @@
+<suite name="open cart application login page" verbose="4" thread-count="5" parallel="tests">
+
+<test name="Loginpagetest">
+<parameter name="browser" value="chrome">
+</parameter>
+<classes>
+<class name="com.qa.webportal.tests.Loginpagetest">
+</class>
+</classes>
+</test>
+
+<test name="RegistrationpageTest">
+<parameter name="browser" value="edge">
+</parameter>
+<classes>
+<class name="com.qa.webportal.tests.RegistrationpageTest">
+</class>
+</classes>
+</test>
+</suite>
